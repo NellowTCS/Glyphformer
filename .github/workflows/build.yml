@@ -34,7 +34,7 @@ jobs:
         run: cp dist/glyphformer.pycapp Glyphformer.pycapp
 
       - name: Commit if changed
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "build: update Glyphformer.pycapp [skip ci]"
           file_pattern: Glyphformer.pycapp
